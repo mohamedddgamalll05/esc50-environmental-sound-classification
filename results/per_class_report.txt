@@ -1,0 +1,56 @@
+                  precision    recall  f1-score   support
+
+             dog      1.000     0.950     0.974        40
+         rooster      0.850     0.850     0.850        40
+             pig      0.946     0.875     0.909        40
+             cow      0.972     0.875     0.921        40
+            frog      0.917     0.825     0.868        40
+             cat      0.878     0.900     0.889        40
+             hen      0.897     0.875     0.886        40
+         insects      0.941     0.800     0.865        40
+           sheep      0.975     0.975     0.975        40
+            crow      0.950     0.950     0.950        40
+            rain      0.951     0.975     0.963        40
+       sea_waves      0.902     0.925     0.914        40
+  crackling_fire      0.810     0.850     0.829        40
+        crickets      0.897     0.875     0.886        40
+  chirping_birds      0.905     0.950     0.927        40
+     water_drops      0.703     0.650     0.675        40
+            wind      0.707     0.725     0.716        40
+   pouring_water      0.927     0.950     0.938        40
+    toilet_flush      1.000     0.925     0.961        40
+    thunderstorm      0.929     0.975     0.951        40
+     crying_baby      0.974     0.950     0.962        40
+        sneezing      0.837     0.900     0.867        40
+        clapping      0.947     0.900     0.923        40
+       breathing      0.822     0.925     0.871        40
+        coughing      0.786     0.825     0.805        40
+       footsteps      0.939     0.775     0.849        40
+        laughing      0.868     0.825     0.846        40
+  brushing_teeth      0.950     0.950     0.950        40
+         snoring      0.923     0.900     0.911        40
+drinking_sipping      0.786     0.825     0.805        40
+ door_wood_knock      0.740     0.925     0.822        40
+     mouse_click      0.619     0.650     0.634        40
+ keyboard_typing      0.972     0.875     0.921        40
+door_wood_creaks      0.795     0.775     0.785        40
+     can_opening      0.786     0.825     0.805        40
+ washing_machine      0.553     0.525     0.538        40
+  vacuum_cleaner      0.892     0.825     0.857        40
+     clock_alarm      1.000     0.925     0.961        40
+      clock_tick      0.795     0.875     0.833        40
+  glass_breaking      0.804     0.925     0.860        40
+      helicopter      0.571     0.600     0.585        40
+        chainsaw      0.878     0.900     0.889        40
+           siren      0.974     0.950     0.962        40
+        car_horn      0.841     0.925     0.881        40
+          engine      0.738     0.775     0.756        40
+           train      0.950     0.950     0.950        40
+    church_bells      1.000     1.000     1.000        40
+        airplane      0.512     0.550     0.530        40
+       fireworks      0.925     0.925     0.925        40
+        hand_saw      1.000     0.875     0.933        40
+
+        accuracy                          0.861      2000
+       macro avg      0.865     0.860     0.861      2000
+    weighted avg      0.865     0.861     0.861      2000

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.env
+# ESC-50 is CC BY-NC: never commit audio, metadata or derived embeddings
+data/
+*.wav
+*.h5
+*.hdf5
+
+# course notebook builds on unlicensed starter code: kept local only
+notebooks/esc50_cnn_yamnet_coursework.ipynb

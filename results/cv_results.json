@@ -1,0 +1,87 @@
+{
+ "features": "YAMNet (frozen, TF-Hub google/yamnet/1) 1024-d frame embeddings, mean+max pooled to 2048-d",
+ "classifier": "StandardScaler + L2 logistic regression (C tuned by inner leave-one-fold-out on training folds)",
+ "protocol": "official ESC-50 5-fold cross-validation (leave one fold out)",
+ "per_fold": [
+  {
+   "fold": 1,
+   "accuracy": 0.835,
+   "chosen_C": 0.1
+  },
+  {
+   "fold": 2,
+   "accuracy": 0.8775,
+   "chosen_C": 0.1
+  },
+  {
+   "fold": 3,
+   "accuracy": 0.8525,
+   "chosen_C": 0.1
+  },
+  {
+   "fold": 4,
+   "accuracy": 0.8775,
+   "chosen_C": 0.1
+  },
+  {
+   "fold": 5,
+   "accuracy": 0.86,
+   "chosen_C": 0.01
+  }
+ ],
+ "mean_accuracy": 0.8605,
+ "std_accuracy": 0.018,
+ "oof_macro_f1": 0.8613,
+ "n_clips": 2000,
+ "n_classes": 50,
+ "runtime_s": 2426.2,
+ "hardest_classes_f1": [
+  [
+   "airplane",
+   0.53
+  ],
+  [
+   "washing_machine",
+   0.538
+  ],
+  [
+   "helicopter",
+   0.585
+  ],
+  [
+   "mouse_click",
+   0.634
+  ],
+  [
+   "water_drops",
+   0.675
+  ]
+ ],
+ "easiest_classes_f1": [
+  [
+   "siren",
+   0.962
+  ],
+  [
+   "rain",
+   0.963
+  ],
+  [
+   "dog",
+   0.974
+  ],
+  [
+   "sheep",
+   0.975
+  ],
+  [
+   "church_bells",
+   1.0
+  ]
+ ],
+ "final_model": {
+  "C": 0.1,
+  "path": "models/yamnet_logreg.npz",
+  "note": "trained on all 2,000 clips; its accuracy is the CV estimate above, not a new test score"
+ }
+}
