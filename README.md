@@ -65,4 +65,4 @@ The exported classifier is stored as plain arrays (`.npz`, loaded with `allow_pi
 - **Dataset:** ESC-50 by K. J. Piczak (2015), **CC BY-NC 3.0**. It is downloaded by the script, not included here. Non-commercial use only.
 - **Model:** YAMNet by Google, Apache-2.0, loaded from TensorFlow Hub.
 - **Starter code:** the original course notebook drew on [sweat0198/audio_classification_CNN_ESC-50](https://github.com/sweat0198/audio_classification_CNN_ESC-50), itself based on [shibuiwilliam/audio_classification_keras](https://github.com/shibuiwilliam/audio_classification_keras). Neither repository has a licence, so **none of their code is included here**: that notebook stays private.
-- The embedding pipeline, evaluation, app and tests were written with AI assistance (Claude). See `CHANGELOG.md`.
+- The embedding pipeline, evaluation, app and tests were written with AI assistance. See `CHANGELOG.md`.

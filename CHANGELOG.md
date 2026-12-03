@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12 — Portfolio release (AI-assisted rebuild)
-Made with AI assistance (Claude).
+Made with AI assistance.
 - New pipeline: frozen YAMNet embeddings (mean+max pooled) + StandardScaler + L2 logistic regression.
 - Evaluation on the 5 official folds, with `C` tuned by an inner leave-one-fold-out search on the training folds only. Result: **86.1% ± 1.8%** accuracy, macro-F1 0.861.
 - Pickle-free model format (`.npz`) and a Streamlit app (`app.py`).
